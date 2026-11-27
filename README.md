@@ -27,20 +27,20 @@
   <img src="https://img.shields.io/badge/TypeScript-033963?style=flat&logo=TypeScript&logoColor=white">
   <img src="https://img.shields.io/badge/Rust-000000?style=flat&logo=Rust&logoColor=white">
   <img src="https://img.shields.io/badge/SQL-CC0000?style=flat&logo=amazondocumentdb&logoColor=white">
-<!-- 
+
   <h3 dir="auto">OS & ENV.</h3>  
   <img src="https://img.shields.io/badge/Windows-0078D6?style=flat&logo=Windows&logoColor=white">
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=Linux&logoColor=white">
   <img src="https://img.shields.io/badge/macOS-000000?style=flat&logo=macOS&logoColor=white">
   <img src="https://img.shields.io/badge/node.js-5FA04E?style=flat&logo=nodedotjs&logoColor=white">
-<!-- 
+ 
   <h3 dir="auto">DBMS & MQ.</h3>  
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=MySQL&logoColor=white">
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=MongoDB&logoColor=white">
   <img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat&logo=PostgreSQL&logoColor=white">
   <img src="https://img.shields.io/badge/Redis-DC382D?style=flat&logo=Redis&logoColor=white">
   <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=flat&logo=RabbitMQ&logoColor=white">
-<!-- 
+ 
   <h3 dir="auto">DevOps & PLATFORMS & TOOLS.</h3>  
   <img src="https://img.shields.io/badge/Airflow-017CEE?style=flat&logo=Apache%20Airflow&logoColor=white">
   <img src="https://img.shields.io/badge/Jenkins-D24939?style=flat&logo=Jenkins&logoColor=white">
@@ -48,7 +48,7 @@
   <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=Kubernetes&logoColor=white">
   <img src="https://img.shields.io/badge/nginx-009639?style=flat&logo=nginx&logoColor=white">
   <img src="https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white">
-<!-- 
+ 
   <h3 dir="auto">FRAMEWORKS & LIB.</h3>  
   <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=TensorFlow&logoColor=white">
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=PyTorch&logoColor=white">
@@ -58,7 +58,7 @@
   <img src="https://img.shields.io/badge/Flask-000000?style=flat&logo=Flask&logoColor=white">
   <img src="https://img.shields.io/badge/Rocket-FF4500?style=flat&logo=Rust&logoColor=white">
   <img src="https://img.shields.io/badge/.NET-512BD4?style=flat&logo=dotnet&logoColor=white">
-<!--   
+   
   <h3 dir="auto">COLLABORATIVE TOOLS.</h3>  
   <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=GitHub&logoColor=white">
   <img src="https://img.shields.io/badge/GitLab-FCA121?style=flat&logo=GitLab&logoColor=white">
@@ -68,7 +68,7 @@
   <img src="https://img.shields.io/badge/Google%20Calendar-4285F4?style=flat&logo=Google-Calendar&logoColor=white">
   <img src="https://img.shields.io/badge/Slack-4A154B?style=flat&logo=Slack&logoColor=white">
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=Jupyter&logoColor=white">
-<!--   
+  
   <h3 dir="auto">ETC.</h3>  
   <img src="https://img.shields.io/badge/JSON-000000?style=flat&logo=JSON&logoColor=white">
   <img src="https://img.shields.io/badge/XML-000000?style=flat&logo=XML&logoColor=white">
@@ -82,9 +82,9 @@
   <img src="https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white">
   <img src="https://img.shields.io/badge/HTML5-777BB4?style=flat&logo=html5&logoColor=white">
   <img src="https://img.shields.io/badge/CSS-777BB4?style=flat&logo=css3&logoColor=white">
-<!--   
+   
   <h3 dir="auto">DEV PLANS.</h3>
-  
+  -->
   <br><br>
   <h3 dir="auto">EXP.</h3>
   <ul>
